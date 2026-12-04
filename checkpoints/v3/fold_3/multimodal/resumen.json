@@ -1,0 +1,14 @@
+{
+    "modelo": "multimodal",
+    "version": "v3",
+    "fold": 3,
+    "mejor_epoca": 29,
+    "epocas_ejecutadas": 44,
+    "train_accuracy": 0.9983333333333333,
+    "val_accuracy": 0.46,
+    "val_precision": 0.4499300144300144,
+    "val_recall": 0.46,
+    "val_f1": 0.40685559995559983,
+    "tiempo_s": 83.67211103500017,
+    "parametros": 222458
+}

@@ -1,0 +1,9 @@
+{
+    "modelo": "multimodal",
+    "mejor_epoca": 26,
+    "epocas_ejecutadas": 41,
+    "train_accuracy": 0.9883333333333333,
+    "val_accuracy": 0.345,
+    "val_f1": 0.2803479623231945,
+    "tiempo_s": 131.00269593100006
+}

@@ -2,10 +2,11 @@
 /dataset_original/
 /dataset_procesado/*
 !/dataset_procesado/README.md
+
 /modelos_preentrenados/*
 !/modelos_preentrenados/README.md
-/checkpoints/*
-!/checkpoints/README.md
+
+# Archivos pesados
 *.npz
 *.avi
 *.mp4
@@ -14,8 +15,18 @@
 *.pt
 *.pth
 *.ckpt
+
+# Permitir los checkpoints del proyecto
+!/checkpoints/**/*.pt
+!/checkpoints/**/*.pth
+!/checkpoints/**/*.ckpt
+!/checkpoints/**/*.npz
+
+# Archivos temporales
 __pycache__/
 .ipynb_checkpoints/
+
+# Archivos sensibles
 .env
 .env.*
 *.pem

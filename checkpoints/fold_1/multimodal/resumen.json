@@ -1,0 +1,12 @@
+{
+    "modelo": "multimodal",
+    "fold": 1,
+    "mejor_epoca": 32,
+    "epocas_ejecutadas": 47,
+    "val_accuracy": 0.295,
+    "val_precision": 0.2620857398415538,
+    "val_recall": 0.295,
+    "val_f1": 0.23879118521072276,
+    "tiempo_s": 153.36164830100006,
+    "parametros": 883634
+}

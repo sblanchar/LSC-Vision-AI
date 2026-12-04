@@ -1,0 +1,14 @@
+{
+    "modelo": "visual",
+    "version": "v2",
+    "fold": 3,
+    "mejor_epoca": 64,
+    "epocas_ejecutadas": 79,
+    "train_accuracy": 1.0,
+    "val_accuracy": 0.52,
+    "val_precision": 0.4891211180124223,
+    "val_recall": 0.52,
+    "val_f1": 0.4653732563732564,
+    "tiempo_s": 92.2179180290002,
+    "parametros": 186546
+}

@@ -1,0 +1,12 @@
+{
+    "modelo": "visual",
+    "fold": 1,
+    "mejor_epoca": 26,
+    "epocas_ejecutadas": 41,
+    "val_accuracy": 0.345,
+    "val_precision": 0.38996603396603396,
+    "val_recall": 0.345,
+    "val_f1": 0.3098020136726019,
+    "tiempo_s": 101.16491213199993,
+    "parametros": 571058
+}

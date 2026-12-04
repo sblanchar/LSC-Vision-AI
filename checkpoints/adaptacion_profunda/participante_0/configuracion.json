@@ -1,0 +1,18 @@
+{
+    "participante": 0,
+    "fold": 1,
+    "metodo": "base",
+    "metodo_base": "fine_tuning",
+    "orden_modelos": [
+        "geometrico",
+        "visual",
+        "multimodal"
+    ],
+    "pesos": [
+        0.4,
+        0.4,
+        0.2
+    ],
+    "ejemplos_por_sena": 3,
+    "pasos_profundos": 0
+}

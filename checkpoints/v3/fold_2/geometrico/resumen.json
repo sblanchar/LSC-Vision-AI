@@ -1,0 +1,14 @@
+{
+    "modelo": "geometrico",
+    "version": "v3",
+    "fold": 2,
+    "mejor_epoca": 52,
+    "epocas_ejecutadas": 67,
+    "train_accuracy": 0.9666666666666667,
+    "val_accuracy": 0.62,
+    "val_precision": 0.5724277944277945,
+    "val_recall": 0.62,
+    "val_f1": 0.5624901144607027,
+    "tiempo_s": 99.82310418500015,
+    "parametros": 66426
+}

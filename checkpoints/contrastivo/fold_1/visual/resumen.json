@@ -1,0 +1,9 @@
+{
+    "modelo": "visual",
+    "mejor_epoca": 35,
+    "epocas_ejecutadas": 50,
+    "train_accuracy": 0.9783333333333334,
+    "val_accuracy": 0.415,
+    "val_f1": 0.35154247713071235,
+    "tiempo_s": 39.88268622000032
+}

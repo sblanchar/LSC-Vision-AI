@@ -1,0 +1,9 @@
+{
+    "modelo": "geometrico",
+    "mejor_epoca": 75,
+    "epocas_ejecutadas": 90,
+    "train_accuracy": 0.94,
+    "val_accuracy": 0.295,
+    "val_f1": 0.23090483372836312,
+    "tiempo_s": 97.41729644399993
+}
