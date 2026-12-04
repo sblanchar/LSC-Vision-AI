@@ -1,0 +1,19 @@
+# Dependencias principales; no es un lockfile.
+# Usar las instalaciones de los cuadernos para la reproducción.
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tqdm
+requests
+opencv-python
+mediapipe
+torch
+torchvision
+timm
+einops
+transformers
+huggingface_hub
+safetensors
+open_clip_torch

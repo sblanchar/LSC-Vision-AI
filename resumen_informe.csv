@@ -1,0 +1,6 @@
+dataset,configuracion,salidas_permitidas,muestras,aciertos,accuracy_pct,protocolo
+LSC50,geometrico_base,50,1000,420,42.0,prueba por participante
+LSC50,ensemble_personalizado,50,250,240,96.0,seleccion por validacion
+LSC50,ensemble_profundo,50,250,245,98.0,exploratorio
+LSC70,geometrico_personalizado,50,210,94,44.76,sin ajuste externo
+LSC70,ensemble_base,3,210,191,90.95,vocabulario restringido

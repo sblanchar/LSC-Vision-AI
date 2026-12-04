@@ -1,0 +1,22 @@
+# Datos y artefactos regenerables
+/dataset_original/
+/dataset_procesado/*
+!/dataset_procesado/README.md
+/modelos_preentrenados/*
+!/modelos_preentrenados/README.md
+/checkpoints/*
+!/checkpoints/README.md
+*.npz
+*.avi
+*.mp4
+*.zip
+*.task
+*.pt
+*.pth
+*.ckpt
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+*.pem
+*.key
