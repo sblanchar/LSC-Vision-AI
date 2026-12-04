@@ -85,15 +85,11 @@ Los siguientes extractos conservan la redacción original de solicitudes relacio
 
 ### Extensión a un conjunto de datos externo
 
-> Ya se presento el proyecto y nos fue bien, el profesor nos dijo que ahora intentaramos predecir con el modeloo que ya entrenamos señas de otro dataset (por ejemplo el LSC70) que opinas? seria complicado?, porque me imagino el lo que quiere ver es que tambien predeci con otro dataset
+> Ya se presento el proyecto y nos fue bien, el profesor nos dijo que ahora intentaramos predecir con el modelo que ya entrenamos señas de otro dataset (por ejemplo el LSC70), el procedimiento seria el mismo?.
 
 ### Alcance de la evaluación externa en el informe
 
-> Y sobre incluir LSC70, si me gustaria dejarlo como una evaluacion externa complementaria
-
-### Requisitos de la documentación final
-
-> Lo que se debia entregar para esta entrega final era el resumen, resultados y conclusiones. Y sobre las referencias tambien estaban bien. Ademas de esas 3 cosas que debo agregar te comente que necesito la arquitectura (diagrama de flujo) me gustaria que este fuera vertical y no horizontal, tambien pues agregar las correciones que nos hizo el profesor en la segunda entrega, y sumado a eso pues de cierta forma documentar o agregar la prueba que hicimos con el otro Dataset que el nos pidio, debe tener un buen hilo conductot y el correcto tiempo verbal
+> Y sobre incluir LSC70, si me gustaria dejarlo como una evaluacion externa complementaria.
 
 ## 3. Verificación y trazabilidad
 
