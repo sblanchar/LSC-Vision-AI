@@ -21,9 +21,9 @@ Comparar representaciones geométricas (MediaPipe Holistic), visuales (C-RADIOv3
 | 05 | Evaluación experimental y personalización |
 | 06 | Demostración de reconocimiento |
 | 07 | Interfaz de presentación LSC Vision AI |
-| 08 | Evaluación externa LSC70 (pendiente de incorporar el cuaderno original desde Colab) |
+| 08 | Evaluación externa complementaria LSC70 |
 
-`src/` contiene las arquitecturas, inferencia y la interfaz. `docs/` contiene el informe final y memoria técnica de LSC50. `resultados/` contiene un resumen de métricas transcrito del informe. `prompts/` documenta la asistencia de IA; no constituye un historial completo.
+`src/` contiene las arquitecturas, inferencia y la interfaz. `docs/` contiene el informe final y memoria técnica de LSC50. `resultados/LSC50/` y `resultados/LSC70/` organizan los resultados experimentales por dataset. `resultados/resumen_informe.csv` contiene un resumen transcrito del informe. `checkpoints/` contiene los pesos y configuraciones de los experimentos. `prompts/` documenta ejemplos textuales y una síntesis retrospectiva de la asistencia de IA; no constituye un historial completo.
 
 ## Datos
 
@@ -36,11 +36,11 @@ Los datos originales, características individuales y modelos preentrenados de t
 
 1. Crear una carpeta `RECONOCIMIENTO_LSC` en Google Drive (MyDrive) y copiar allí `src/`. Los cuadernos originales utilizan `/content/drive/MyDrive/RECONOCIMIENTO_LSC` como raíz.
 2. Abrir los cuadernos 01 a 05, en orden. Ejecutar las instalaciones y las etapas de extracción y entrenamiento que contienen. Una GPU es recomendable para C-RADIOv3-B.
-3. Conservar los metadatos, NPZ, configuraciones y checkpoints que generan los cuadernos. Los archivos no están incluidos en este paquete. Las dependencias de Colab cambian; `requirements.txt` enumera dependencias principales, no un entorno bloqueado y probado.
+3. Conservar los metadatos, NPZ, configuraciones y checkpoints que generan los cuadernos. Los checkpoints compartidos se encuentran en `checkpoints/`; para utilizarlos, copiar esa carpeta conservando sus subdirectorios a la raíz de trabajo en Drive. Los datasets, características procesadas y extractores preentrenados deben obtenerse o regenerarse mediante los cuadernos originales. Las dependencias de Colab cambian; `requirements.txt` enumera dependencias principales, no un entorno bloqueado y probado.
 4. Con los modelos y datos disponibles, ejecutar el cuaderno 06 y después 07 para la demostración. El cuaderno 07 verifica los archivos requeridos antes de iniciar.
-5. Para reproducir la extensión externa, incorporar el cuaderno 08 original y ejecutarlo después de completar LSC50. No se actualizan los parámetros del Transformer en la evaluación externa; el ajuste exploratorio de pesos del ensemble sí utiliza etiquetas del piloto.
+5. Para reproducir la extensión externa, abrir el cuaderno 08 de `notebooks/` y ejecutarlo después de preparar los datos, extractores y checkpoints requeridos de LSC50. No se actualizan los parámetros del Transformer en la evaluación externa; el ajuste exploratorio de pesos del ensemble sí utiliza etiquetas del piloto.
 
-Consultar `docs/Entrega_final.pdf` para el protocolo, las métricas y limitaciones. Los cuadernos 01–07 se distribuyen sin salidas de ejecución para evitar datos personales o archivos incrustados. No se ha probado una ejecución integral desde un entorno limpio.
+Consultar `docs/Entrega_final.pdf` para el protocolo, las métricas y limitaciones. Los cuadernos 01–07 del paquete inicial se distribuyeron sin salidas de ejecución. El cuaderno 08 se incorporó posteriormente desde Colab. Los resultados archivados en `resultados/LSC50/` y `resultados/LSC70/` se conservan como evidencias; los cuadernos mantienen sus rutas originales de trabajo y regeneran sus propios resultados. No se ha probado una ejecución integral desde un entorno limpio.
 
 ## Resultados principales
 
@@ -53,6 +53,12 @@ Consultar `docs/Entrega_final.pdf` para el protocolo, las métricas y limitacion
 | LSC70, ensemble base, vocabulario restringido a tres clases | 90,95 % |
 
 Los protocolos son diferentes: el 98 % se seleccionó después de examinar la prueba y el 90,95 % supone conocer las tres categorías posibles. La evaluación externa no demuestra generalización a las 50 clases en cualquier condición.
+
+## Documentación de experimentos
+
+- [Checkpoints y configuraciones](checkpoints/README.md)
+- [Resultados experimentales](resultados/README.md)
+- [Registro de asistencia de IA](prompts/README.md)
 
 ## Autoría y uso
 
