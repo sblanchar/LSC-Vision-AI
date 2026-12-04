@@ -1,0 +1,4 @@
+configuracion,accuracy,f1,top3
+Adaptacion original,89.8,88.16190476190476,98.4
+Fine-Tuning,92.80000000000001,91.66857142857143,98.6
+Ensemble optimizado,93.0,91.91047619047617,98.6

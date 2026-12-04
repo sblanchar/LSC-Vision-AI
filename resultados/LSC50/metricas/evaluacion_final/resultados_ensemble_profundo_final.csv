@@ -1,0 +1,6 @@
+participante,reproducible,modelo,accuracy,precision,recall,f1,top3
+0,True,ensemble,1.0,1.0,1.0,1.0,1.0
+1,True,ensemble,0.98,0.97,0.98,0.9733333333333333,1.0
+2,True,ensemble,0.98,0.97,0.98,0.9733333333333333,1.0
+3,True,ensemble,0.96,0.96,0.96,0.96,1.0
+4,True,ensemble,0.98,0.97,0.98,0.9733333333333333,1.0

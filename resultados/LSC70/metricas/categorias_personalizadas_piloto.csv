@@ -1,0 +1,6 @@
+modelo,HOLA,NOMBRE,YO
+ensemble_ponderado,0.0,50.0,60.0
+ensemble_uniforme,0.0,50.0,60.0
+geometrico,0.0,50.0,60.0
+multimodal,40.0,0.0,0.0
+visual,0.0,10.0,10.0

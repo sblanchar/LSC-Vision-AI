@@ -1,0 +1,3 @@
+modelo,aciertos_originales,aciertos_nuevos,accuracy_original,accuracy_nuevo,predicciones_modificadas,estabilidad_pct
+Geometrico personalizado - 50 clases,11,12,36.666666666666664,40.0,2,93.33333333333333
+Ensemble base - 3 clases,29,29,96.66666666666667,96.66666666666667,0,100.0

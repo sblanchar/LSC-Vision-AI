@@ -1,0 +1,937 @@
+﻿real,prediccion,cantidad,modelo
+¿QUÉ?,¿DÓNDE?,7,geometrico
+¿POR QUÉ?,¿DÓNDE?,7,geometrico
+NIÑA,TRISTE,7,geometrico
+BIENVENIDO,VIVIR,6,geometrico
+¿CÓMO ESTÁS?,¿DÓNDE?,6,geometrico
+¿QUÉ?,¿CÓMO?,6,geometrico
+POCO,MUCHO,6,geometrico
+MAL,NIÑO,5,geometrico
+POR FAVOR,HAMBRE,5,geometrico
+NIÑO,NIÑA,5,geometrico
+PERMISO,GRACIAS,5,geometrico
+¿CUÁNDO?,¿CÓMO ESTÁS?,4,geometrico
+COMER,¿QUÉ?,4,geometrico
+USTEDES,TODOS,4,geometrico
+COMER,MUJER,4,geometrico
+YO,NOMBRE,4,geometrico
+USTEDES,TÍO,4,geometrico
+HOMBRE,TÍO,4,geometrico
+HOMBRE,HOLA,4,geometrico
+NUNCA,TODOS,4,geometrico
+TÍO,NOMBRE,4,geometrico
+CONTENTO,FELIZ,4,geometrico
+¿CUÁNDO?,PERMISO,4,geometrico
+¿QUIÉN?,MUCHO,4,geometrico
+TÚ,¿DÓNDE?,4,geometrico
+TÚ,TÍO,4,geometrico
+¿CÓMO ESTÁS?,¿CUÁNDO?,4,geometrico
+BUENAS NOCHES,FAMILIA,4,geometrico
+MUCHO,VIVIR,4,geometrico
+NIÑA,TÍO,4,geometrico
+ABURRIDO,TÍO,4,geometrico
+MUCHO,FAMILIA,4,geometrico
+¿CÓMO?,¿DÓNDE?,4,geometrico
+NIÑO,TÍO,4,geometrico
+MUJER,PERMISO,4,geometrico
+MUJER,¿CUÁNDO?,4,geometrico
+MAL,TÍO,4,geometrico
+PERDÓN,GRACIAS,4,geometrico
+PERDÓN,FAMILIA,4,geometrico
+PERDÓN,MUCHO,4,geometrico
+GRACIAS,BIENVENIDO,4,geometrico
+HOLA,TÍO,4,geometrico
+POR FAVOR,TRABAJAR,4,geometrico
+TRISTE,NIÑA,4,geometrico
+ADIÓS,TÍO,4,geometrico
+ADIÓS,¿QUIÉN?,4,geometrico
+¿CÓMO?,¿CÓMO ESTÁS?,4,geometrico
+ABUELO,TÍO,4,geometrico
+COMER,SEÑA,3,geometrico
+TRABAJAR,TÍO,3,geometrico
+VIVIR,BUENOS DÍAS,3,geometrico
+¿CUÁNDO?,PERDÓN,3,geometrico
+ABUELO,¿DÓNDE?,3,geometrico
+YO,¿CÓMO?,3,geometrico
+BIEN,¿DÓNDE?,3,geometrico
+VIVIR,CONTENTO,3,geometrico
+USTEDES,¿QUIÉN?,3,geometrico
+USTEDES,NUNCA,3,geometrico
+¿CÓMO ESTÁS?,¿CÓMO?,3,geometrico
+TRISTE,¿DÓNDE?,3,geometrico
+HOMBRE,¿QUIÉN?,3,geometrico
+HOMBRE,¿DÓNDE?,3,geometrico
+PERSONAS,¿DÓNDE?,3,geometrico
+NUNCA,¿DÓNDE?,3,geometrico
+SENTIR,PERDÓN,3,geometrico
+SENTIR,PERMISO,3,geometrico
+PERSONAS,DIFERENTE,3,geometrico
+PERSONAS,TÍO,3,geometrico
+POCO,TRISTE,3,geometrico
+POCO,¿DÓNDE?,3,geometrico
+TRISTE,ABURRIDO,3,geometrico
+FELIZ,CONTENTO,3,geometrico
+FELIZ,¿CÓMO ESTÁS?,3,geometrico
+BUENAS TARDES,SEÑA,3,geometrico
+TODOS,MUCHO,3,geometrico
+TRABAJAR,HERMANO,3,geometrico
+BIEN,NOMBRE,3,geometrico
+CON GUSTO,PERDÓN,3,geometrico
+TRISTE,MAL,3,geometrico
+TÍO,HERMANO,3,geometrico
+MAL,¿DÓNDE?,3,geometrico
+NIÑO,TRISTE,3,geometrico
+HERMANO,TÍO,3,geometrico
+MUJER,TÍO,3,geometrico
+NIÑO,¿DÓNDE?,3,geometrico
+NIÑA,¿DÓNDE?,3,geometrico
+MÁS O MENOS,TÍO,3,geometrico
+NOMBRE,HERMANO,3,geometrico
+ABURRIDO,¿DÓNDE?,3,geometrico
+¿DÓNDE?,¿QUÉ?,3,geometrico
+¿POR QUÉ?,HOLA,3,geometrico
+ABUELO,MUCHO,3,geometrico
+¿POR QUÉ?,PERDÓN,2,geometrico
+¿CÓMO?,¿QUÉ?,2,geometrico
+¿POR QUÉ?,MUCHO,2,geometrico
+ADIÓS,HOMBRE,2,geometrico
+NOMBRE,TÍO,2,geometrico
+MÁS O MENOS,SENTIR,2,geometrico
+MÁS O MENOS,PERSONAS,2,geometrico
+MÁS O MENOS,¿DÓNDE?,2,geometrico
+MÁS O MENOS,¿CÓMO?,2,geometrico
+HERMANO,PERSONAS,2,geometrico
+NUNCA,HAMBRE,2,geometrico
+NUNCA,HOMBRE,2,geometrico
+MUJER,ABUELO,2,geometrico
+MUCHO,POCO,2,geometrico
+SEÑA,JUCIOSO,2,geometrico
+SEÑA,NOMBRE,2,geometrico
+SEÑA,POR FAVOR,2,geometrico
+SENTIR,GRACIAS,2,geometrico
+TODOS,NUNCA,2,geometrico
+DIFERENTE,BUENOS DÍAS,2,geometrico
+GRACIAS,PERDÓN,2,geometrico
+¿POR QUÉ?,¿QUIÉN?,2,geometrico
+ABURRIDO,MAL,2,geometrico
+ABURRIDO,HOLA,2,geometrico
+¿QUIÉN?,TÍO,2,geometrico
+TÚ,POCO,2,geometrico
+TÚ,PERSONAS,2,geometrico
+CON GUSTO,GRACIAS,2,geometrico
+BIEN,PERMISO,2,geometrico
+¿CÓMO ESTÁS?,BIENVENIDO,2,geometrico
+TRABAJAR,POR FAVOR,2,geometrico
+COMER,ABUELO,2,geometrico
+BUENOS DÍAS,FAMILIA,2,geometrico
+VIVIR,MUCHO,2,geometrico
+VIVIR,BIENVENIDO,2,geometrico
+USTEDES,¿DÓNDE?,2,geometrico
+¿CÓMO ESTÁS?,¿QUÉ?,2,geometrico
+BIEN,TRISTE,2,geometrico
+BIENVENIDO,¿DÓNDE?,2,geometrico
+BIENVENIDO,¿CÓMO ESTÁS?,2,geometrico
+¿CUÁNDO?,GRACIAS,2,geometrico
+¿QUÉ?,VIVIR,2,geometrico
+¿QUÉ?,¿CÓMO ESTÁS?,2,geometrico
+BUENAS NOCHES,BUENOS DÍAS,2,geometrico
+BIENVENIDO,PERDÓN,2,geometrico
+SEÑA,HERMANO,2,geometrico
+PERSONAS,¿QUIÉN?,2,geometrico
+PERMISO,¿CUÁNDO?,2,geometrico
+CON GUSTO,PERMISO,2,geometrico
+PERSONAS,POCO,2,geometrico
+¿CÓMO?,FELIZ,1,geometrico
+¿POR QUÉ?,TÍO,1,geometrico
+ABUELO,HOLA,1,geometrico
+¿CÓMO?,¿CUÁNDO?,1,geometrico
+ADIÓS,¿DÓNDE?,1,geometrico
+¿POR QUÉ?,PERMISO,1,geometrico
+¿POR QUÉ?,VIVIR,1,geometrico
+NIÑO,MAL,1,geometrico
+MUCHO,¿DÓNDE?,1,geometrico
+MUCHO,¿POR QUÉ?,1,geometrico
+MUJER,HOLA,1,geometrico
+MUJER,PERDÓN,1,geometrico
+MUJER,MAL,1,geometrico
+MUJER,¿CÓMO?,1,geometrico
+MUJER,POCO,1,geometrico
+NOMBRE,HAMBRE,1,geometrico
+NIÑO,TÚ,1,geometrico
+GRACIAS,VIVIR,1,geometrico
+NIÑO,POCO,1,geometrico
+NOMBRE,TRISTE,1,geometrico
+MUJER,¿DÓNDE?,1,geometrico
+MÁS O MENOS,MAL,1,geometrico
+NUNCA,HERMANO,1,geometrico
+NIÑA,HOLA,1,geometrico
+NIÑA,ABURRIDO,1,geometrico
+MÁS O MENOS,TÚ,1,geometrico
+NUNCA,PERSONAS,1,geometrico
+MÁS O MENOS,NOMBRE,1,geometrico
+MÁS O MENOS,PERDÓN,1,geometrico
+ADIÓS,USTEDES,1,geometrico
+ADIÓS,MÁS O MENOS,1,geometrico
+ADIÓS,HOLA,1,geometrico
+ABURRIDO,TRISTE,1,geometrico
+ABURRIDO,TRABAJAR,1,geometrico
+ABURRIDO,NIÑO,1,geometrico
+ABURRIDO,MUCHO,1,geometrico
+MUCHO,MUJER,1,geometrico
+MUCHO,HERMANO,1,geometrico
+NIÑA,MAL,1,geometrico
+¿POR QUÉ?,DIFERENTE,1,geometrico
+¿DÓNDE?,VIVIR,1,geometrico
+¿DÓNDE?,¿CÓMO ESTÁS?,1,geometrico
+¿DÓNDE?,¿CÓMO?,1,geometrico
+PERSONAS,MUCHO,1,geometrico
+PERSONAS,MAL,1,geometrico
+PERSONAS,NUNCA,1,geometrico
+PERSONAS,POR FAVOR,1,geometrico
+PERMISO,¿CÓMO ESTÁS?,1,geometrico
+PERMISO,¿QUIÉN?,1,geometrico
+PERSONAS,HAMBRE,1,geometrico
+PERSONAS,HOMBRE,1,geometrico
+PERMISO,CON GUSTO,1,geometrico
+NIÑO,ABURRIDO,1,geometrico
+PERMISO,POR FAVOR,1,geometrico
+PERMISO,VIVIR,1,geometrico
+MAL,HAMBRE,1,geometrico
+MAL,NIÑA,1,geometrico
+MAL,YO,1,geometrico
+MAL,ABURRIDO,1,geometrico
+POCO,COMER,1,geometrico
+NUNCA,TÍO,1,geometrico
+PERSONAS,TODOS,1,geometrico
+JUCIOSO,POR FAVOR,1,geometrico
+PERDÓN,NOMBRE,1,geometrico
+PERDÓN,BUENAS TARDES,1,geometrico
+CON GUSTO,¿CÓMO ESTÁS?,1,geometrico
+NUNCA,¿QUIÉN?,1,geometrico
+CON GUSTO,TODOS,1,geometrico
+PERMISO,BUENAS TARDES,1,geometrico
+PERDÓN,SEÑA,1,geometrico
+PERMISO,MUCHO,1,geometrico
+SEÑA,BUENAS NOCHES,1,geometrico
+CON GUSTO,¿CÓMO?,1,geometrico
+CONTENTO,¿CÓMO ESTÁS?,1,geometrico
+FELIZ,TÍO,1,geometrico
+FELIZ,¿DÓNDE?,1,geometrico
+FELIZ,¿CÓMO?,1,geometrico
+GRACIAS,CON GUSTO,1,geometrico
+GRACIAS,CONTENTO,1,geometrico
+BUENAS TARDES,PERDÓN,1,geometrico
+BUENAS TARDES,JUCIOSO,1,geometrico
+TRABAJAR,MUCHO,1,geometrico
+TRABAJAR,NOMBRE,1,geometrico
+TRABAJAR,JUCIOSO,1,geometrico
+TRABAJAR,HAMBRE,1,geometrico
+TODOS,TÍO,1,geometrico
+SEÑA,¿QUIÉN?,1,geometrico
+POR FAVOR,¿CÓMO?,1,geometrico
+POCO,TÚ,1,geometrico
+POCO,¿CUÁNDO?,1,geometrico
+POR FAVOR,NOMBRE,1,geometrico
+SENTIR,¿CÓMO ESTÁS?,1,geometrico
+SENTIR,NOMBRE,1,geometrico
+POCO,MUJER,1,geometrico
+POCO,SEÑA,1,geometrico
+COMER,MUCHO,1,geometrico
+COMER,¿CUÁNDO?,1,geometrico
+CON GUSTO,BIENVENIDO,1,geometrico
+CON GUSTO,MUCHO,1,geometrico
+TÚ,TRISTE,1,geometrico
+TÍO,FAMILIA,1,geometrico
+SENTIR,¿CÓMO?,1,geometrico
+SENTIR,¿QUÉ?,1,geometrico
+¿CÓMO ESTÁS?,VIVIR,1,geometrico
+USTEDES,ADIÓS,1,geometrico
+USTEDES,PERSONAS,1,geometrico
+COMER,ABURRIDO,1,geometrico
+COMER,HERMANO,1,geometrico
+TRABAJAR,YO,1,geometrico
+YO,HAMBRE,1,geometrico
+VIVIR,¿DÓNDE?,1,geometrico
+TRISTE,TÍO,1,geometrico
+TRISTE,TÚ,1,geometrico
+BIEN,MAL,1,geometrico
+TRISTE,HOLA,1,geometrico
+BUENAS TARDES,BUENAS NOCHES,1,geometrico
+¿CÓMO?,BIENVENIDO,1,geometrico
+¿CUÁNDO?,POCO,1,geometrico
+¿CUÁNDO?,¿DÓNDE?,1,geometrico
+BIEN,TÍO,1,geometrico
+BIENVENIDO,GRACIAS,1,geometrico
+BUENAS TARDES,BIENVENIDO,1,geometrico
+¿CUÁNDO?,BIENVENIDO,1,geometrico
+¿CÓMO?,DIFERENTE,1,geometrico
+¿CÓMO?,CONTENTO,1,geometrico
+BIEN,SENTIR,1,geometrico
+YO,¿CÓMO ESTÁS?,1,geometrico
+¿QUÉ?,DIFERENTE,1,geometrico
+¿QUÉ?,FELIZ,1,geometrico
+YO,SENTIR,1,geometrico
+ABUELO,¿CUÁNDO?,1,geometrico
+¿QUIÉN?,VIVIR,1,geometrico
+¿QUIÉN?,¿CÓMO?,1,geometrico
+¿QUIÉN?,¿DÓNDE?,1,geometrico
+ABUELO,ABURRIDO,1,geometrico
+¿QUÉ?,¿DÓNDE?,7,visual
+¿CÓMO?,¿CÓMO ESTÁS?,7,visual
+TODOS,NUNCA,6,visual
+HOMBRE,¿POR QUÉ?,6,visual
+NOMBRE,YO,6,visual
+ABUELO,¿CUÁNDO?,5,visual
+¿QUÉ?,HAMBRE,5,visual
+YO,POR FAVOR,5,visual
+GRACIAS,BUENAS TARDES,5,visual
+CON GUSTO,POR FAVOR,5,visual
+USTEDES,PERSONAS,5,visual
+HAMBRE,POR FAVOR,5,visual
+SEÑA,HAMBRE,5,visual
+HERMANO,MUCHO,5,visual
+MUJER,TÚ,5,visual
+FELIZ,DIFERENTE,5,visual
+POCO,MUCHO,5,visual
+HOMBRE,¿CUÁNDO?,5,visual
+FELIZ,CONTENTO,4,visual
+¿DÓNDE?,¿CÓMO?,4,visual
+NIÑO,NIÑA,4,visual
+ABURRIDO,¿CUÁNDO?,4,visual
+PERSONAS,USTEDES,4,visual
+¿CÓMO?,HAMBRE,4,visual
+MAL,POR FAVOR,4,visual
+MUJER,COMER,4,visual
+MUCHO,VIVIR,4,visual
+¿CÓMO ESTÁS?,¿CÓMO?,4,visual
+¿CUÁNDO?,¿QUIÉN?,4,visual
+BUENAS TARDES,¿QUIÉN?,4,visual
+¿CÓMO?,¿DÓNDE?,4,visual
+TRABAJAR,YO,4,visual
+SEÑA,PERDÓN,4,visual
+SENTIR,PERMISO,4,visual
+SENTIR,MÁS O MENOS,4,visual
+NIÑO,TÚ,4,visual
+PERDÓN,HAMBRE,4,visual
+TÚ,USTEDES,4,visual
+TRISTE,TÍO,4,visual
+VIVIR,HAMBRE,4,visual
+¿DÓNDE?,HAMBRE,3,visual
+BIENVENIDO,JUCIOSO,3,visual
+¿QUÉ?,BIENVENIDO,3,visual
+ABURRIDO,HAMBRE,3,visual
+BIEN,USTEDES,3,visual
+ABURRIDO,COMER,3,visual
+¿POR QUÉ?,¿CUÁNDO?,3,visual
+NIÑA,¿CUÁNDO?,3,visual
+NUNCA,TODOS,3,visual
+ABUELO,TÚ,3,visual
+¿POR QUÉ?,ADIÓS,3,visual
+¿POR QUÉ?,HOLA,3,visual
+ADIÓS,MUCHO,3,visual
+PERMISO,GRACIAS,3,visual
+PERMISO,BIENVENIDO,3,visual
+SEÑA,SENTIR,3,visual
+PERDÓN,TÍO,3,visual
+PERDÓN,¿CUÁNDO?,3,visual
+ADIÓS,HOLA,3,visual
+MUJER,¿POR QUÉ?,3,visual
+MÁS O MENOS,PERSONAS,3,visual
+MÁS O MENOS,USTEDES,3,visual
+MÁS O MENOS,¿POR QUÉ?,3,visual
+MUJER,NIÑA,3,visual
+NIÑA,ABURRIDO,3,visual
+GRACIAS,PERMISO,3,visual
+CONTENTO,DIFERENTE,3,visual
+TÍO,DIFERENTE,3,visual
+USTEDES,BUENAS TARDES,3,visual
+HOMBRE,TRISTE,3,visual
+PERMISO,¿QUIÉN?,3,visual
+VIVIR,YO,3,visual
+CONTENTO,¿CÓMO?,3,visual
+VIVIR,BUENOS DÍAS,3,visual
+COMER,NIÑA,3,visual
+TRISTE,YO,3,visual
+TÚ,POCO,3,visual
+VIVIR,MUCHO,3,visual
+BUENAS TARDES,TRABAJAR,3,visual
+¿CÓMO ESTÁS?,¿CUÁNDO?,3,visual
+¿CUÁNDO?,GRACIAS,3,visual
+ABURRIDO,NIÑO,3,visual
+NIÑO,ABURRIDO,3,visual
+ADIÓS,NUNCA,3,visual
+POCO,TRABAJAR,3,visual
+POCO,TÚ,3,visual
+MUCHO,HAMBRE,3,visual
+¿QUIÉN?,¿CUÁNDO?,2,visual
+¿QUIÉN?,TRABAJAR,2,visual
+BIENVENIDO,PERSONAS,2,visual
+BIENVENIDO,GRACIAS,2,visual
+YO,PERSONAS,2,visual
+ABUELO,BUENAS TARDES,2,visual
+¿QUIÉN?,GRACIAS,2,visual
+ABUELO,COMER,2,visual
+POR FAVOR,CON GUSTO,2,visual
+SEÑA,HERMANO,2,visual
+TRABAJAR,PERSONAS,2,visual
+COMER,¿QUIÉN?,2,visual
+VIVIR,CONTENTO,2,visual
+DIFERENTE,BIEN,2,visual
+BIENVENIDO,¿DÓNDE?,2,visual
+¿CUÁNDO?,ABURRIDO,2,visual
+BUENOS DÍAS,BUENAS TARDES,2,visual
+COMER,TÚ,2,visual
+BIEN,COMER,2,visual
+USTEDES,DIFERENTE,2,visual
+TRISTE,NIÑO,2,visual
+TRISTE,¿CUÁNDO?,2,visual
+FAMILIA,BUENOS DÍAS,2,visual
+TRABAJAR,POR FAVOR,2,visual
+GRACIAS,¿CUÁNDO?,2,visual
+GRACIAS,¿QUIÉN?,2,visual
+JUCIOSO,POR FAVOR,2,visual
+SENTIR,TRISTE,2,visual
+SENTIR,YO,2,visual
+HOLA,COMER,2,visual
+SENTIR,CON GUSTO,2,visual
+POR FAVOR,¿CUÁNDO?,2,visual
+SENTIR,HAMBRE,2,visual
+SENTIR,POR FAVOR,2,visual
+HAMBRE,YO,2,visual
+SEÑA,PERMISO,2,visual
+TÍO,NOMBRE,2,visual
+MAL,NUNCA,2,visual
+PERSONAS,¿QUIÉN?,2,visual
+PERSONAS,DIFERENTE,2,visual
+PERDÓN,TRISTE,2,visual
+MUCHO,POCO,2,visual
+NIÑA,PERSONAS,2,visual
+NIÑA,NIÑO,2,visual
+MÁS O MENOS,SENTIR,2,visual
+NOMBRE,HOLA,2,visual
+MUJER,PERSONAS,2,visual
+PERSONAS,POCO,2,visual
+NUNCA,USTEDES,2,visual
+NUNCA,¿QUIÉN?,2,visual
+ABURRIDO,TÚ,2,visual
+ABURRIDO,YO,2,visual
+NUNCA,¿POR QUÉ?,2,visual
+ADIÓS,¿POR QUÉ?,2,visual
+¿DÓNDE?,SEÑA,2,visual
+¿DÓNDE?,¿CÓMO ESTÁS?,2,visual
+ABUELO,PERSONAS,2,visual
+ABUELO,NIÑO,2,visual
+¿POR QUÉ?,MUJER,1,visual
+¿POR QUÉ?,MAL,1,visual
+¿DÓNDE?,MÁS O MENOS,1,visual
+¿DÓNDE?,BUENOS DÍAS,1,visual
+¿QUIÉN?,BUENAS TARDES,1,visual
+¿QUIÉN?,BIENVENIDO,1,visual
+ADIÓS,TODOS,1,visual
+ADIÓS,SEÑA,1,visual
+ADIÓS,POR FAVOR,1,visual
+ADIÓS,MAL,1,visual
+ABURRIDO,NIÑA,1,visual
+MÁS O MENOS,ABUELO,1,visual
+MUJER,¿CUÁNDO?,1,visual
+NIÑO,¿QUIÉN?,1,visual
+NIÑO,¿CUÁNDO?,1,visual
+NIÑO,TODOS,1,visual
+NIÑO,HOLA,1,visual
+NIÑO,HAMBRE,1,visual
+NIÑO,COMER,1,visual
+NIÑO,ABUELO,1,visual
+NIÑA,¿QUIÉN?,1,visual
+NIÑA,YO,1,visual
+NIÑA,USTEDES,1,visual
+NIÑA,TÚ,1,visual
+NIÑA,TRABAJAR,1,visual
+NUNCA,¿CUÁNDO?,1,visual
+NUNCA,NOMBRE,1,visual
+NUNCA,HOLA,1,visual
+NUNCA,BUENAS TARDES,1,visual
+NOMBRE,¿CUÁNDO?,1,visual
+NOMBRE,TÍO,1,visual
+NOMBRE,TRABAJAR,1,visual
+MAL,USTEDES,1,visual
+MAL,PERSONAS,1,visual
+NIÑA,MAL,1,visual
+NIÑA,COMER,1,visual
+NIÑA,ABUELO,1,visual
+MÁS O MENOS,¿DÓNDE?,1,visual
+MÁS O MENOS,POR FAVOR,1,visual
+MÁS O MENOS,HAMBRE,1,visual
+NOMBRE,HAMBRE,1,visual
+NOMBRE,BUENAS TARDES,1,visual
+PERMISO,POR FAVOR,1,visual
+PERMISO,PERSONAS,1,visual
+PERMISO,NIÑA,1,visual
+PERMISO,MÁS O MENOS,1,visual
+PERMISO,MUJER,1,visual
+PERMISO,MUCHO,1,visual
+PERMISO,HAMBRE,1,visual
+PERMISO,CON GUSTO,1,visual
+PERDÓN,¿QUIÉN?,1,visual
+HERMANO,POCO,1,visual
+HERMANO,HAMBRE,1,visual
+MUJER,ABURRIDO,1,visual
+MUCHO,¿CUÁNDO?,1,visual
+MUCHO,COMER,1,visual
+MUCHO,BUENAS NOCHES,1,visual
+MUCHO,BIEN,1,visual
+MAL,¿POR QUÉ?,1,visual
+PERDÓN,PERMISO,1,visual
+PERDÓN,HERMANO,1,visual
+POCO,HAMBRE,1,visual
+POCO,ABURRIDO,1,visual
+PERSONAS,TÚ,1,visual
+PERSONAS,TRABAJAR,1,visual
+PERSONAS,NIÑA,1,visual
+PERSONAS,MÁS O MENOS,1,visual
+FELIZ,FAMILIA,1,visual
+MAL,NIÑA,1,visual
+MAL,JUCIOSO,1,visual
+MAL,HOLA,1,visual
+JUCIOSO,¿QUIÉN?,1,visual
+JUCIOSO,BUENAS NOCHES,1,visual
+HOLA,¿POR QUÉ?,1,visual
+HOLA,ADIÓS,1,visual
+PERSONAS,BIENVENIDO,1,visual
+PERMISO,¿CUÁNDO?,1,visual
+SEÑA,CON GUSTO,1,visual
+SENTIR,PERSONAS,1,visual
+SENTIR,MAL,1,visual
+POR FAVOR,YO,1,visual
+POR FAVOR,HAMBRE,1,visual
+CON GUSTO,¿QUÉ?,1,visual
+CON GUSTO,YO,1,visual
+HAMBRE,¿QUÉ?,1,visual
+HAMBRE,¿CÓMO ESTÁS?,1,visual
+HAMBRE,SENTIR,1,visual
+HAMBRE,BUENAS TARDES,1,visual
+GRACIAS,BUENAS NOCHES,1,visual
+FELIZ,¿CÓMO ESTÁS?,1,visual
+FELIZ,VIVIR,1,visual
+POCO,¿QUIÉN?,1,visual
+POCO,USTEDES,1,visual
+TRABAJAR,POCO,1,visual
+TRABAJAR,NIÑA,1,visual
+TRABAJAR,DIFERENTE,1,visual
+TODOS,¿POR QUÉ?,1,visual
+TODOS,USTEDES,1,visual
+SEÑA,JUCIOSO,1,visual
+SEÑA,GRACIAS,1,visual
+TÍO,YO,1,visual
+TÍO,USTEDES,1,visual
+TÍO,TRABAJAR,1,visual
+TÍO,PERMISO,1,visual
+TÍO,JUCIOSO,1,visual
+TÍO,BIEN,1,visual
+TRISTE,¿QUIÉN?,1,visual
+TRISTE,TÚ,1,visual
+TRISTE,POCO,1,visual
+TRISTE,PERSONAS,1,visual
+USTEDES,MUCHO,1,visual
+USTEDES,BIENVENIDO,1,visual
+TÚ,¿QUIÉN?,1,visual
+TÚ,TRISTE,1,visual
+TÚ,TRABAJAR,1,visual
+TÚ,PERSONAS,1,visual
+TÚ,NUNCA,1,visual
+TÚ,NIÑO,1,visual
+TÚ,NIÑA,1,visual
+BUENAS TARDES,HAMBRE,1,visual
+BUENAS NOCHES,¿QUIÉN?,1,visual
+BUENAS NOCHES,BUENAS TARDES,1,visual
+FAMILIA,¿DÓNDE?,1,visual
+FAMILIA,¿CUÁNDO?,1,visual
+FAMILIA,DIFERENTE,1,visual
+FAMILIA,BUENAS NOCHES,1,visual
+DIFERENTE,FAMILIA,1,visual
+CONTENTO,¿CÓMO ESTÁS?,1,visual
+CONTENTO,YO,1,visual
+CONTENTO,HAMBRE,1,visual
+CONTENTO,FELIZ,1,visual
+CONTENTO,FAMILIA,1,visual
+TÚ,HERMANO,1,visual
+TÍO,¿QUIÉN?,1,visual
+TÍO,¿CÓMO?,1,visual
+YO,NUNCA,1,visual
+YO,HAMBRE,1,visual
+YO,CON GUSTO,1,visual
+YO,BIEN,1,visual
+USTEDES,¿QUIÉN?,1,visual
+USTEDES,¿CUÁNDO?,1,visual
+USTEDES,TÚ,1,visual
+USTEDES,POR FAVOR,1,visual
+BIEN,HAMBRE,1,visual
+BIEN,DIFERENTE,1,visual
+CON GUSTO,PERSONAS,1,visual
+CON GUSTO,NUNCA,1,visual
+COMER,¿CUÁNDO?,1,visual
+COMER,MUJER,1,visual
+BUENOS DÍAS,BUENAS NOCHES,1,visual
+BUENAS TARDES,PERMISO,1,visual
+USTEDES,POCO,1,visual
+USTEDES,NUNCA,1,visual
+¿CÓMO ESTÁS?,TÚ,1,visual
+¿CÓMO ESTÁS?,HAMBRE,1,visual
+¿CÓMO ESTÁS?,BUENAS TARDES,1,visual
+¿CÓMO ESTÁS?,BUENAS NOCHES,1,visual
+¿CUÁNDO?,TRISTE,1,visual
+¿CUÁNDO?,TODOS,1,visual
+¿CUÁNDO?,SEÑA,1,visual
+¿CUÁNDO?,COMER,1,visual
+¿CÓMO?,BUENAS TARDES,1,visual
+¿CÓMO?,BIENVENIDO,1,visual
+¿CÓMO ESTÁS?,¿DÓNDE?,1,visual
+BIENVENIDO,¿QUÉ?,1,visual
+BIENVENIDO,¿QUIÉN?,1,visual
+BIENVENIDO,HAMBRE,1,visual
+BIEN,¿CUÁNDO?,1,visual
+BIEN,YO,1,visual
+BIEN,TÍO,1,visual
+BIEN,POCO,1,visual
+BIEN,NIÑA,1,visual
+YO,TRISTE,1,visual
+¿QUÉ?,PERSONAS,1,visual
+¿QUÉ?,MÁS O MENOS,1,visual
+¿QUÉ?,DIFERENTE,1,visual
+¿QUÉ?,BUENAS TARDES,1,visual
+¿QUIÉN?,¿CÓMO ESTÁS?,1,visual
+¿QUIÉN?,POR FAVOR,1,visual
+ABUELO,HAMBRE,1,visual
+¿QUÉ?,¿POR QUÉ?,1,visual
+ABURRIDO,BUENAS TARDES,1,visual
+SEÑA,JUCIOSO,8,multimodal
+COMER,NIÑO,7,multimodal
+NIÑA,NIÑO,7,multimodal
+TÍO,HERMANO,6,multimodal
+¿CÓMO?,¿DÓNDE?,6,multimodal
+¿CÓMO?,¿CÓMO ESTÁS?,6,multimodal
+¿DÓNDE?,¿CÓMO?,5,multimodal
+YO,POR FAVOR,5,multimodal
+NUNCA,¿POR QUÉ?,5,multimodal
+HERMANO,DIFERENTE,5,multimodal
+CON GUSTO,POR FAVOR,5,multimodal
+PERSONAS,POCO,5,multimodal
+PERDÓN,JUCIOSO,5,multimodal
+¿QUÉ?,¿DÓNDE?,4,multimodal
+¿CÓMO ESTÁS?,¿CÓMO?,4,multimodal
+¿POR QUÉ?,HOMBRE,4,multimodal
+ABUELO,ABURRIDO,4,multimodal
+¿POR QUÉ?,BIENVENIDO,4,multimodal
+ADIÓS,¿POR QUÉ?,4,multimodal
+MÁS O MENOS,SENTIR,4,multimodal
+POR FAVOR,CON GUSTO,4,multimodal
+NUNCA,TODOS,4,multimodal
+NOMBRE,HERMANO,4,multimodal
+¿QUÉ?,HAMBRE,4,multimodal
+NIÑO,ABURRIDO,4,multimodal
+NUNCA,JUCIOSO,4,multimodal
+TRABAJAR,HERMANO,4,multimodal
+TODOS,¿POR QUÉ?,4,multimodal
+GRACIAS,¿CUÁNDO?,4,multimodal
+HOLA,¿POR QUÉ?,4,multimodal
+USTEDES,PERSONAS,4,multimodal
+FELIZ,DIFERENTE,4,multimodal
+DIFERENTE,HERMANO,4,multimodal
+CONTENTO,FELIZ,4,multimodal
+FELIZ,CONTENTO,4,multimodal
+ABURRIDO,MUCHO,4,multimodal
+MUCHO,HERMANO,4,multimodal
+HOMBRE,¿POR QUÉ?,4,multimodal
+ABURRIDO,NIÑO,4,multimodal
+ADIÓS,BIENVENIDO,4,multimodal
+¿QUIÉN?,GRACIAS,3,multimodal
+¿QUIÉN?,ABURRIDO,3,multimodal
+ABUELO,PERDÓN,3,multimodal
+ABUELO,NIÑA,3,multimodal
+ABURRIDO,¿CUÁNDO?,3,multimodal
+PERDÓN,HERMANO,3,multimodal
+NOMBRE,PERDÓN,3,multimodal
+NIÑO,PERDÓN,3,multimodal
+¿CÓMO ESTÁS?,¿POR QUÉ?,3,multimodal
+¿CÓMO?,HAMBRE,3,multimodal
+USTEDES,¿POR QUÉ?,3,multimodal
+TÚ,NIÑO,3,multimodal
+HOMBRE,BIENVENIDO,3,multimodal
+TRABAJAR,USTEDES,3,multimodal
+MUJER,¿POR QUÉ?,3,multimodal
+MÁS O MENOS,BIENVENIDO,3,multimodal
+MÁS O MENOS,¿POR QUÉ?,3,multimodal
+MUCHO,DIFERENTE,3,multimodal
+MUJER,NIÑO,3,multimodal
+NIÑA,ABURRIDO,3,multimodal
+PERSONAS,NIÑO,3,multimodal
+PERMISO,¿CUÁNDO?,3,multimodal
+NIÑA,PERDÓN,3,multimodal
+CON GUSTO,SENTIR,3,multimodal
+COMER,¿POR QUÉ?,3,multimodal
+¿CÓMO ESTÁS?,HERMANO,3,multimodal
+FAMILIA,HERMANO,3,multimodal
+¿CUÁNDO?,MUCHO,3,multimodal
+¿CUÁNDO?,¿CÓMO ESTÁS?,3,multimodal
+¿CUÁNDO?,NIÑO,3,multimodal
+BUENAS TARDES,¿CUÁNDO?,3,multimodal
+¿CÓMO ESTÁS?,DIFERENTE,3,multimodal
+TRISTE,¿POR QUÉ?,3,multimodal
+TÚ,¿POR QUÉ?,3,multimodal
+VIVIR,BUENOS DÍAS,3,multimodal
+HERMANO,FAMILIA,3,multimodal
+BUENOS DÍAS,BUENAS NOCHES,3,multimodal
+CON GUSTO,USTEDES,3,multimodal
+BIEN,POCO,3,multimodal
+BIENVENIDO,HERMANO,3,multimodal
+BIEN,TRABAJAR,3,multimodal
+BIEN,¿POR QUÉ?,3,multimodal
+POCO,MUCHO,3,multimodal
+PERSONAS,¿POR QUÉ?,3,multimodal
+SENTIR,HAMBRE,3,multimodal
+TODOS,HOMBRE,3,multimodal
+ABUELO,NIÑO,2,multimodal
+¿QUÉ?,¿CÓMO ESTÁS?,2,multimodal
+ABUELO,¿CUÁNDO?,2,multimodal
+¿POR QUÉ?,HOLA,2,multimodal
+¿DÓNDE?,¿QUÉ?,2,multimodal
+¿DÓNDE?,HERMANO,2,multimodal
+VIVIR,YO,2,multimodal
+VIVIR,HAMBRE,2,multimodal
+TÚ,TRISTE,2,multimodal
+YO,BIEN,2,multimodal
+TÍO,PERDÓN,2,multimodal
+TÍO,NOMBRE,2,multimodal
+CONTENTO,HERMANO,2,multimodal
+USTEDES,PERDÓN,2,multimodal
+BUENAS TARDES,BUENAS NOCHES,2,multimodal
+¿CUÁNDO?,COMER,2,multimodal
+¿CUÁNDO?,ABURRIDO,2,multimodal
+YO,VIVIR,2,multimodal
+BIENVENIDO,¿POR QUÉ?,2,multimodal
+BIEN,¿CUÁNDO?,2,multimodal
+CON GUSTO,TODOS,2,multimodal
+BUENAS NOCHES,HERMANO,2,multimodal
+GRACIAS,HERMANO,2,multimodal
+CONTENTO,¿CÓMO ESTÁS?,2,multimodal
+HOLA,BIENVENIDO,2,multimodal
+HOLA,MAL,2,multimodal
+USTEDES,BIENVENIDO,2,multimodal
+USTEDES,ADIÓS,2,multimodal
+TRABAJAR,¿QUIÉN?,2,multimodal
+TRISTE,POCO,2,multimodal
+TRISTE,ABURRIDO,2,multimodal
+MAL,PERDÓN,2,multimodal
+TÚ,POCO,2,multimodal
+TÚ,COMER,2,multimodal
+POCO,TRABAJAR,2,multimodal
+POCO,ABURRIDO,2,multimodal
+MUJER,ABURRIDO,2,multimodal
+SENTIR,TODOS,2,multimodal
+TODOS,BIENVENIDO,2,multimodal
+SEÑA,GRACIAS,2,multimodal
+MUJER,BIENVENIDO,2,multimodal
+POCO,YO,2,multimodal
+SENTIR,GRACIAS,2,multimodal
+MUCHO,POCO,2,multimodal
+PERMISO,USTEDES,2,multimodal
+MÁS O MENOS,BIEN,2,multimodal
+POCO,¿CUÁNDO?,2,multimodal
+NOMBRE,TÍO,2,multimodal
+PERDÓN,MUCHO,2,multimodal
+PERDÓN,POCO,2,multimodal
+PERDÓN,USTEDES,2,multimodal
+PERMISO,BUENAS TARDES,2,multimodal
+NIÑO,NIÑA,2,multimodal
+NIÑO,¿POR QUÉ?,2,multimodal
+NUNCA,NOMBRE,2,multimodal
+NIÑA,¿POR QUÉ?,2,multimodal
+¿QUIÉN?,PERMISO,2,multimodal
+¿QUIÉN?,TRABAJAR,2,multimodal
+¿QUÉ?,BIENVENIDO,2,multimodal
+BIEN,MUJER,2,multimodal
+ABURRIDO,NIÑA,1,multimodal
+ABURRIDO,PERMISO,1,multimodal
+ABURRIDO,TRISTE,1,multimodal
+ABURRIDO,¿CÓMO ESTÁS?,1,multimodal
+ADIÓS,HOMBRE,1,multimodal
+ADIÓS,POR FAVOR,1,multimodal
+ADIÓS,TODOS,1,multimodal
+BIEN,BIENVENIDO,1,multimodal
+BIEN,NIÑA,1,multimodal
+BIEN,PERMISO,1,multimodal
+¿POR QUÉ?,MUJER,1,multimodal
+¿POR QUÉ?,PERMISO,1,multimodal
+¿POR QUÉ?,TODOS,1,multimodal
+¿QUIÉN?,BIEN,1,multimodal
+¿QUIÉN?,BUENAS TARDES,1,multimodal
+¿QUIÉN?,NIÑA,1,multimodal
+¿QUIÉN?,TODOS,1,multimodal
+¿QUIÉN?,¿CÓMO ESTÁS?,1,multimodal
+¿QUIÉN?,¿CÓMO?,1,multimodal
+¿QUÉ?,DIFERENTE,1,multimodal
+NIÑA,¿CUÁNDO?,1,multimodal
+NIÑO,SEÑA,1,multimodal
+NIÑO,¿CUÁNDO?,1,multimodal
+NOMBRE,JUCIOSO,1,multimodal
+NOMBRE,USTEDES,1,multimodal
+NOMBRE,¿CÓMO?,1,multimodal
+NUNCA,ADIÓS,1,multimodal
+NUNCA,BIENVENIDO,1,multimodal
+NUNCA,HOMBRE,1,multimodal
+NUNCA,YO,1,multimodal
+PERDÓN,BIENVENIDO,1,multimodal
+PERDÓN,PERMISO,1,multimodal
+PERDÓN,TÍO,1,multimodal
+PERDÓN,TÚ,1,multimodal
+PERMISO,BIENVENIDO,1,multimodal
+PERMISO,HAMBRE,1,multimodal
+PERMISO,JUCIOSO,1,multimodal
+PERMISO,NIÑO,1,multimodal
+PERMISO,POCO,1,multimodal
+PERMISO,TRABAJAR,1,multimodal
+PERMISO,YO,1,multimodal
+PERMISO,¿CÓMO?,1,multimodal
+PERMISO,¿QUIÉN?,1,multimodal
+PERSONAS,BIENVENIDO,1,multimodal
+PERSONAS,HOMBRE,1,multimodal
+MUJER,TRISTE,1,multimodal
+MUJER,¿CUÁNDO?,1,multimodal
+MÁS O MENOS,HERMANO,1,multimodal
+MÁS O MENOS,NUNCA,1,multimodal
+MÁS O MENOS,POCO,1,multimodal
+MÁS O MENOS,TRABAJAR,1,multimodal
+MÁS O MENOS,YO,1,multimodal
+NIÑA,BIEN,1,multimodal
+NIÑA,HERMANO,1,multimodal
+NIÑA,MUCHO,1,multimodal
+PERSONAS,PERDÓN,1,multimodal
+PERSONAS,SEÑA,1,multimodal
+PERSONAS,TRABAJAR,1,multimodal
+PERSONAS,USTEDES,1,multimodal
+POCO,NIÑA,1,multimodal
+POCO,PERMISO,1,multimodal
+POCO,SEÑA,1,multimodal
+POCO,¿POR QUÉ?,1,multimodal
+MUCHO,COMER,1,multimodal
+MUCHO,PERMISO,1,multimodal
+MUCHO,TÍO,1,multimodal
+MUCHO,¿POR QUÉ?,1,multimodal
+MUCHO,¿QUÉ?,1,multimodal
+MUJER,ABUELO,1,multimodal
+MUJER,FAMILIA,1,multimodal
+MUJER,MUCHO,1,multimodal
+MUJER,PERDÓN,1,multimodal
+MUJER,POCO,1,multimodal
+POR FAVOR,TODOS,1,multimodal
+POR FAVOR,TRABAJAR,1,multimodal
+SENTIR,CON GUSTO,1,multimodal
+SENTIR,DIFERENTE,1,multimodal
+SENTIR,YO,1,multimodal
+SENTIR,¿POR QUÉ?,1,multimodal
+SEÑA,BUENOS DÍAS,1,multimodal
+SEÑA,CON GUSTO,1,multimodal
+SEÑA,HAMBRE,1,multimodal
+SEÑA,PERMISO,1,multimodal
+SEÑA,USTEDES,1,multimodal
+SEÑA,¿CUÁNDO?,1,multimodal
+SEÑA,¿POR QUÉ?,1,multimodal
+TODOS,MÁS O MENOS,1,multimodal
+TODOS,NUNCA,1,multimodal
+TODOS,¿CÓMO?,1,multimodal
+TRABAJAR,HOLA,1,multimodal
+TRABAJAR,JUCIOSO,1,multimodal
+TRABAJAR,POCO,1,multimodal
+TRABAJAR,TÍO,1,multimodal
+TRISTE,ABUELO,1,multimodal
+HOMBRE,ABURRIDO,1,multimodal
+HOMBRE,FAMILIA,1,multimodal
+HOMBRE,MUCHO,1,multimodal
+MAL,ABURRIDO,1,multimodal
+MAL,BIENVENIDO,1,multimodal
+MAL,HOLA,1,multimodal
+MAL,HOMBRE,1,multimodal
+MAL,NIÑO,1,multimodal
+MAL,NUNCA,1,multimodal
+MAL,TRISTE,1,multimodal
+MAL,USTEDES,1,multimodal
+MAL,YO,1,multimodal
+MAL,¿POR QUÉ?,1,multimodal
+TRISTE,BIEN,1,multimodal
+TRISTE,HOMBRE,1,multimodal
+TRISTE,MUCHO,1,multimodal
+TRISTE,MUJER,1,multimodal
+TRISTE,TRABAJAR,1,multimodal
+TRISTE,TÍO,1,multimodal
+TÍO,DIFERENTE,1,multimodal
+TÍO,FAMILIA,1,multimodal
+TÍO,MAL,1,multimodal
+TÍO,USTEDES,1,multimodal
+TÚ,ABURRIDO,1,multimodal
+TÚ,MUCHO,1,multimodal
+TÚ,SEÑA,1,multimodal
+TÚ,TRABAJAR,1,multimodal
+TÚ,USTEDES,1,multimodal
+TÚ,YO,1,multimodal
+USTEDES,JUCIOSO,1,multimodal
+USTEDES,MAL,1,multimodal
+USTEDES,NIÑO,1,multimodal
+GRACIAS,NIÑA,1,multimodal
+GRACIAS,PERMISO,1,multimodal
+GRACIAS,SEÑA,1,multimodal
+GRACIAS,¿CÓMO?,1,multimodal
+HAMBRE,NUNCA,1,multimodal
+HAMBRE,SENTIR,1,multimodal
+HAMBRE,TODOS,1,multimodal
+HAMBRE,¿QUIÉN?,1,multimodal
+HOLA,NIÑA,1,multimodal
+HOMBRE,ABUELO,1,multimodal
+USTEDES,TODOS,1,multimodal
+USTEDES,TRABAJAR,1,multimodal
+USTEDES,TRISTE,1,multimodal
+VIVIR,DIFERENTE,1,multimodal
+VIVIR,HERMANO,1,multimodal
+VIVIR,MUCHO,1,multimodal
+VIVIR,¿CÓMO ESTÁS?,1,multimodal
+VIVIR,¿CÓMO?,1,multimodal
+YO,CON GUSTO,1,multimodal
+CONTENTO,SENTIR,1,multimodal
+DIFERENTE,VIVIR,1,multimodal
+FAMILIA,BUENOS DÍAS,1,multimodal
+FAMILIA,MUCHO,1,multimodal
+FELIZ,BUENAS NOCHES,1,multimodal
+FELIZ,HERMANO,1,multimodal
+GRACIAS,BIEN,1,multimodal
+GRACIAS,BUENAS NOCHES,1,multimodal
+GRACIAS,BUENOS DÍAS,1,multimodal
+YO,MAL,1,multimodal
+YO,POCO,1,multimodal
+YO,TRABAJAR,1,multimodal
+YO,TÚ,1,multimodal
+YO,¿POR QUÉ?,1,multimodal
+¿CUÁNDO?,POCO,1,multimodal
+¿CUÁNDO?,POR FAVOR,1,multimodal
+¿CUÁNDO?,¿CÓMO?,1,multimodal
+BUENAS TARDES,HERMANO,1,multimodal
+BUENAS TARDES,PERMISO,1,multimodal
+BUENAS TARDES,USTEDES,1,multimodal
+COMER,MUCHO,1,multimodal
+COMER,¿CUÁNDO?,1,multimodal
+CON GUSTO,PERMISO,1,multimodal
+BIENVENIDO,GRACIAS,1,multimodal
+BIENVENIDO,PERDÓN,1,multimodal
+BIENVENIDO,SENTIR,1,multimodal
+BIENVENIDO,USTEDES,1,multimodal
+BIENVENIDO,¿CÓMO ESTÁS?,1,multimodal
+BUENAS NOCHES,BUENAS TARDES,1,multimodal
+BUENAS NOCHES,BUENOS DÍAS,1,multimodal
+BUENAS NOCHES,FAMILIA,1,multimodal
+BUENAS TARDES,BIENVENIDO,1,multimodal
+¿CÓMO ESTÁS?,¿QUÉ?,1,multimodal
+¿DÓNDE?,DIFERENTE,1,multimodal
+¿DÓNDE?,¿CÓMO ESTÁS?,1,multimodal
+¿POR QUÉ?,ADIÓS,1,multimodal
+¿QUÉ?,USTEDES,1,multimodal
+ABURRIDO,COMER,1,multimodal
+¿QUÉ?,¿CÓMO?,1,multimodal
+ABUELO,MUCHO,1,multimodal
+¿QUÉ?,¿POR QUÉ?,1,multimodal

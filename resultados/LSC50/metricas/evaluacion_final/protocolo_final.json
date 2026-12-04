@@ -1,0 +1,20 @@
+{
+    "versiones": {
+        "geometrico": "v3",
+        "visual": "v2",
+        "multimodal": "v3"
+    },
+    "parametros": {
+        "geometrico": 66426,
+        "visual": 186546,
+        "multimodal": 222458
+    },
+    "seed": 42,
+    "batch_size": 16,
+    "epochs": 100,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "paciencia": 15,
+    "criterio_seleccion": "validation_macro_f1",
+    "dispositivo": "cpu"
+}

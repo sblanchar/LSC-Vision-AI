@@ -1,0 +1,16 @@
+participante,configuracion,seleccion_validacion,modelo,accuracy,precision,recall,f1,top3
+0,Tres ejemplos,base,ensemble,0.96,0.94,0.96,0.9466666666666668,1.0
+0,Fine-Tuning profundo,base,ensemble,1.0,1.0,1.0,1.0,1.0
+0,Sistema seleccionado,base,ensemble,0.96,0.94,0.96,0.9466666666666668,1.0
+1,Tres ejemplos,base,ensemble,0.96,0.94,0.96,0.9466666666666665,1.0
+1,Fine-Tuning profundo,base,ensemble,0.98,0.97,0.98,0.9733333333333333,1.0
+1,Sistema seleccionado,base,ensemble,0.96,0.94,0.96,0.9466666666666665,1.0
+2,Tres ejemplos,base,ensemble,0.94,0.91,0.94,0.92,1.0
+2,Fine-Tuning profundo,base,ensemble,0.98,0.97,0.98,0.9733333333333333,1.0
+2,Sistema seleccionado,base,ensemble,0.94,0.91,0.94,0.92,1.0
+3,Tres ejemplos,base,ensemble,0.96,0.96,0.96,0.96,1.0
+3,Fine-Tuning profundo,base,ensemble,0.96,0.96,0.96,0.96,1.0
+3,Sistema seleccionado,base,ensemble,0.96,0.96,0.96,0.96,1.0
+4,Tres ejemplos,base,ensemble,0.98,0.97,0.98,0.9733333333333333,0.98
+4,Fine-Tuning profundo,base,ensemble,0.98,0.97,0.98,0.9733333333333333,1.0
+4,Sistema seleccionado,base,ensemble,0.98,0.97,0.98,0.9733333333333333,0.98

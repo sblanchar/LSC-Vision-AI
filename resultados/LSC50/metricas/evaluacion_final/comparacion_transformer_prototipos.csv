@@ -1,0 +1,11 @@
+modelo,metodo,accuracy,f1,top3
+ensemble,Transformer original,0.45,0.4000892930598813,0.61
+visual,Transformer original,0.415,0.3714679575670287,0.645
+visual,Prototipos,0.335,0.299001221001221,0.635
+multimodal,Transformer original,0.335,0.279238518538894,0.535
+geometrico,Transformer original,0.325,0.243062826062826,0.35
+visual,Vecinos,0.3,0.2597333320274497,0.5
+multimodal,Prototipos,0.235,0.1777279028694637,0.335
+multimodal,Vecinos,0.22,0.16225501679337995,0.35
+geometrico,Vecinos,0.195,0.12892690446808092,0.26
+geometrico,Prototipos,0.175,0.1239166389166389,0.27
